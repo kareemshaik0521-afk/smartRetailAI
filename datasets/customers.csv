@@ -1,0 +1,221 @@
+external_id,name,email,location,preferred_category
+CUST-0001,Amelia Reed,amelia.reed.1@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0002,Zoe Perry,zoe.perry.2@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0003,Jack Diaz,jack.diaz.3@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0004,Elena Patel,elena.patel.4@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0005,Liam Diaz,liam.diaz.5@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0006,Ava Price,ava.price.6@synthetic-retail.example,"New York, NY",Electronics
+CUST-0007,Logan Foster,logan.foster.7@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0008,Daniel Henderson,daniel.henderson.8@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0009,Sana Kim,sana.kim.9@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0010,Priya Ross,priya.ross.10@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0011,Ethan Patel,ethan.patel.11@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0012,Isabella Diaz,isabella.diaz.12@synthetic-retail.example,"New York, NY",Electronics
+CUST-0013,Harper Carter,harper.carter.13@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0014,Lily Bell,lily.bell.14@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0015,Henry Patel,henry.patel.15@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0016,Liam Coleman,liam.coleman.16@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0017,Noah Perry,noah.perry.17@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0018,Isabella Hayes,isabella.hayes.18@synthetic-retail.example,"New York, NY",Electronics
+CUST-0019,Grace Flores,grace.flores.19@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0020,Nora Brooks,nora.brooks.20@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0021,Kabir Ross,kabir.ross.21@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0022,Noah Brooks,noah.brooks.22@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0023,Lucas Ward,lucas.ward.23@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0024,Ella Rivera,ella.rivera.24@synthetic-retail.example,"New York, NY",Electronics
+CUST-0025,Benjamin Ward,benjamin.ward.25@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0026,Priya Nguyen,priya.nguyen.26@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0027,Jack Murphy,jack.murphy.27@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0028,Ava Carter,ava.carter.28@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0029,Maya Sharma,maya.sharma.29@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0030,James Morgan,james.morgan.30@synthetic-retail.example,"New York, NY",Electronics
+CUST-0031,Lily Singh,lily.singh.31@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0032,Sebastian Price,sebastian.price.32@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0033,Meera Foster,meera.foster.33@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0034,Noah Ward,noah.ward.34@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0035,Logan Nguyen,logan.nguyen.35@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0036,James Bell,james.bell.36@synthetic-retail.example,"New York, NY",Electronics
+CUST-0037,Henry Carter,henry.carter.37@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0038,Sana Diaz,sana.diaz.38@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0039,Elena Perry,elena.perry.39@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0040,Maya Sharma,maya.sharma.40@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0041,Isabella Carter,isabella.carter.41@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0042,Elijah Coleman,elijah.coleman.42@synthetic-retail.example,"New York, NY",Electronics
+CUST-0043,Daniel Henderson,daniel.henderson.43@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0044,Hannah Sharma,hannah.sharma.44@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0045,Liam Morgan,liam.morgan.45@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0046,Chloe Nguyen,chloe.nguyen.46@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0047,Mason Cooper,mason.cooper.47@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0048,James Kim,james.kim.48@synthetic-retail.example,"New York, NY",Electronics
+CUST-0049,Sana Singh,sana.singh.49@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0050,Kabir Kim,kabir.kim.50@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0051,Clara Diaz,clara.diaz.51@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0052,Mason Carter,mason.carter.52@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0053,Grace Singh,grace.singh.53@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0054,Zoe Flores,zoe.flores.54@synthetic-retail.example,"New York, NY",Electronics
+CUST-0055,Henry Singh,henry.singh.55@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0056,Kabir Henderson,kabir.henderson.56@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0057,Ethan Rivera,ethan.rivera.57@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0058,Jacob Morgan,jacob.morgan.58@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0059,Zoe Rivera,zoe.rivera.59@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0060,Jack Diaz,jack.diaz.60@synthetic-retail.example,"New York, NY",Electronics
+CUST-0061,Sana Kim,sana.kim.61@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0062,Julian Bell,julian.bell.62@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0063,Liam Bennett,liam.bennett.63@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0064,Amelia Diaz,amelia.diaz.64@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0065,James Patel,james.patel.65@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0066,Arjun Hayes,arjun.hayes.66@synthetic-retail.example,"New York, NY",Electronics
+CUST-0067,Kabir Perry,kabir.perry.67@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0068,Ethan Coleman,ethan.coleman.68@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0069,Ethan Morgan,ethan.morgan.69@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0070,Chloe Kim,chloe.kim.70@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0071,James Reed,james.reed.71@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0072,Priya Kim,priya.kim.72@synthetic-retail.example,"New York, NY",Electronics
+CUST-0073,Elena Singh,elena.singh.73@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0074,Ethan Carter,ethan.carter.74@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0075,Chloe Murphy,chloe.murphy.75@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0076,Ella Henderson,ella.henderson.76@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0077,Aria Hayes,aria.hayes.77@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0078,Arjun Ross,arjun.ross.78@synthetic-retail.example,"New York, NY",Electronics
+CUST-0079,Julian Coleman,julian.coleman.79@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0080,Olivia Henderson,olivia.henderson.80@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0081,Aiden Nguyen,aiden.nguyen.81@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0082,Aiden Reed,aiden.reed.82@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0083,Hannah Nguyen,hannah.nguyen.83@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0084,Rohan Reed,rohan.reed.84@synthetic-retail.example,"New York, NY",Electronics
+CUST-0085,Noah Carter,noah.carter.85@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0086,Maya Ward,maya.ward.86@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0087,Aiden Patel,aiden.patel.87@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0088,Aria Murphy,aria.murphy.88@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0089,Nora Price,nora.price.89@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0090,Clara Singh,clara.singh.90@synthetic-retail.example,"New York, NY",Electronics
+CUST-0091,Ethan Henderson,ethan.henderson.91@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0092,Mason Coleman,mason.coleman.92@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0093,Amelia Henderson,amelia.henderson.93@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0094,Aria Bennett,aria.bennett.94@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0095,Sebastian Murphy,sebastian.murphy.95@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0096,Julian Patel,julian.patel.96@synthetic-retail.example,"New York, NY",Electronics
+CUST-0097,Ethan Bell,ethan.bell.97@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0098,Isabella Bennett,isabella.bennett.98@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0099,Benjamin Murphy,benjamin.murphy.99@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0100,Zoe Carter,zoe.carter.100@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0101,Sebastian Murphy,sebastian.murphy.101@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0102,Meera Carter,meera.carter.102@synthetic-retail.example,"New York, NY",Electronics
+CUST-0103,Ava Coleman,ava.coleman.103@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0104,Aiden Henderson,aiden.henderson.104@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0105,Lily Sharma,lily.sharma.105@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0106,Nora Ward,nora.ward.106@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0107,Sana Brooks,sana.brooks.107@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0108,Elena Diaz,elena.diaz.108@synthetic-retail.example,"New York, NY",Electronics
+CUST-0109,Ava Patel,ava.patel.109@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0110,James Bell,james.bell.110@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0111,Henry Flores,henry.flores.111@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0112,Aria Sharma,aria.sharma.112@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0113,Rohan Flores,rohan.flores.113@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0114,Liam Coleman,liam.coleman.114@synthetic-retail.example,"New York, NY",Electronics
+CUST-0115,Chloe Cooper,chloe.cooper.115@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0116,Amelia Rivera,amelia.rivera.116@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0117,Sebastian Bell,sebastian.bell.117@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0118,Meera Sharma,meera.sharma.118@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0119,Sophia Cooper,sophia.cooper.119@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0120,Ava Brooks,ava.brooks.120@synthetic-retail.example,"New York, NY",Electronics
+CUST-0121,Chloe Reed,chloe.reed.121@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0122,Benjamin Price,benjamin.price.122@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0123,Lily Murphy,lily.murphy.123@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0124,Hannah Price,hannah.price.124@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0125,Clara Foster,clara.foster.125@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0126,Chloe Flores,chloe.flores.126@synthetic-retail.example,"New York, NY",Electronics
+CUST-0127,Amelia Rivera,amelia.rivera.127@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0128,Zoe Ross,zoe.ross.128@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0129,Aria Kim,aria.kim.129@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0130,Arjun Henderson,arjun.henderson.130@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0131,Ethan Nguyen,ethan.nguyen.131@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0132,Isabella Reed,isabella.reed.132@synthetic-retail.example,"New York, NY",Electronics
+CUST-0133,Zoe Kim,zoe.kim.133@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0134,Zoe Singh,zoe.singh.134@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0135,Hannah Perry,hannah.perry.135@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0136,Liam Singh,liam.singh.136@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0137,Liam Carter,liam.carter.137@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0138,Chloe Rivera,chloe.rivera.138@synthetic-retail.example,"New York, NY",Electronics
+CUST-0139,James Perry,james.perry.139@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0140,Aria Foster,aria.foster.140@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0141,Elena Henderson,elena.henderson.141@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0142,Noah Bennett,noah.bennett.142@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0143,Lucas Reed,lucas.reed.143@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0144,Amelia Nguyen,amelia.nguyen.144@synthetic-retail.example,"New York, NY",Electronics
+CUST-0145,Elijah Murphy,elijah.murphy.145@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0146,Daniel Perry,daniel.perry.146@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0147,Jack Reed,jack.reed.147@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0148,Ava Patel,ava.patel.148@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0149,Chloe Hayes,chloe.hayes.149@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0150,Aiden Ross,aiden.ross.150@synthetic-retail.example,"New York, NY",Electronics
+CUST-0151,Aria Rivera,aria.rivera.151@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0152,Sebastian Price,sebastian.price.152@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0153,Kabir Rivera,kabir.rivera.153@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0154,Olivia Cooper,olivia.cooper.154@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0155,Amelia Bennett,amelia.bennett.155@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0156,Harper Bell,harper.bell.156@synthetic-retail.example,"New York, NY",Electronics
+CUST-0157,Sebastian Carter,sebastian.carter.157@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0158,Sebastian Diaz,sebastian.diaz.158@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0159,Clara Kim,clara.kim.159@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0160,Lucas Sharma,lucas.sharma.160@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0161,Mason Price,mason.price.161@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0162,Zoe Foster,zoe.foster.162@synthetic-retail.example,"New York, NY",Electronics
+CUST-0163,Priya Cooper,priya.cooper.163@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0164,Hannah Brooks,hannah.brooks.164@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0165,Elena Morgan,elena.morgan.165@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0166,Isabella Kim,isabella.kim.166@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0167,Mason Ward,mason.ward.167@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0168,Lily Carter,lily.carter.168@synthetic-retail.example,"New York, NY",Electronics
+CUST-0169,Daniel Diaz,daniel.diaz.169@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0170,Kabir Bennett,kabir.bennett.170@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0171,Noah Coleman,noah.coleman.171@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0172,Isabella Flores,isabella.flores.172@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0173,Ella Foster,ella.foster.173@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0174,Aria Price,aria.price.174@synthetic-retail.example,"New York, NY",Electronics
+CUST-0175,Arjun Brooks,arjun.brooks.175@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0176,Julian Morgan,julian.morgan.176@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0177,Liam Kim,liam.kim.177@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0178,Logan Bell,logan.bell.178@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0179,Benjamin Patel,benjamin.patel.179@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0180,Hannah Cooper,hannah.cooper.180@synthetic-retail.example,"New York, NY",Electronics
+CUST-0181,Meera Brooks,meera.brooks.181@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0182,Julian Bell,julian.bell.182@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0183,Liam Kim,liam.kim.183@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0184,Isabella Coleman,isabella.coleman.184@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0185,James Patel,james.patel.185@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0186,Sebastian Diaz,sebastian.diaz.186@synthetic-retail.example,"New York, NY",Electronics
+CUST-0187,Clara Henderson,clara.henderson.187@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0188,Marcus Hayes,marcus.hayes.188@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0189,Maya Cooper,maya.cooper.189@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0190,Elijah Nguyen,elijah.nguyen.190@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0191,Benjamin Ward,benjamin.ward.191@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0192,Nora Kim,nora.kim.192@synthetic-retail.example,"New York, NY",Electronics
+CUST-0193,Kabir Diaz,kabir.diaz.193@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0194,Maya Perry,maya.perry.194@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0195,Lucas Reed,lucas.reed.195@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0196,Benjamin Bennett,benjamin.bennett.196@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0197,Sebastian Diaz,sebastian.diaz.197@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0198,Priya Henderson,priya.henderson.198@synthetic-retail.example,"New York, NY",Electronics
+CUST-0199,Clara Sharma,clara.sharma.199@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0200,Ava Bell,ava.bell.200@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0201,Mason Rivera,mason.rivera.201@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0202,Aiden Ross,aiden.ross.202@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0203,Sebastian Bennett,sebastian.bennett.203@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0204,Arjun Morgan,arjun.morgan.204@synthetic-retail.example,"New York, NY",Electronics
+CUST-0205,Ava Bennett,ava.bennett.205@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0206,Noah Reed,noah.reed.206@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0207,Jacob Bennett,jacob.bennett.207@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0208,Lily Singh,lily.singh.208@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0209,Aria Henderson,aria.henderson.209@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0210,Julian Hayes,julian.hayes.210@synthetic-retail.example,"New York, NY",Electronics
+CUST-0211,Clara Flores,clara.flores.211@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0212,Ethan Brooks,ethan.brooks.212@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0213,Harper Bell,harper.bell.213@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0214,James Bennett,james.bennett.214@synthetic-retail.example,"Seattle, WA",Home & Living
+CUST-0215,Henry Cooper,henry.cooper.215@synthetic-retail.example,"Boston, MA",Fitness & Sports
+CUST-0216,Meera Rivera,meera.rivera.216@synthetic-retail.example,"New York, NY",Electronics
+CUST-0217,Lucas Bell,lucas.bell.217@synthetic-retail.example,"San Francisco, CA",Footwear
+CUST-0218,Maya Price,maya.price.218@synthetic-retail.example,"Chicago, IL",Apparel
+CUST-0219,Harper Hayes,harper.hayes.219@synthetic-retail.example,"Austin, TX",Accessories
+CUST-0220,Benjamin Perry,benjamin.perry.220@synthetic-retail.example,"Seattle, WA",Home & Living

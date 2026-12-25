@@ -1,0 +1,9 @@
+external_id,name,category,discount_pct,start_date,end_date,uplift_pct,status
+PROMO-001,Summer Audio Week,Electronics,10,2026-07-13,2026-07-28,24,Completed
+PROMO-002,Marathon Season Footwear,Footwear,15,2026-08-07,2026-08-22,32,Completed
+PROMO-003,Autumn Layering Event,Apparel,15,2026-09-06,2026-09-20,27,Completed
+PROMO-004,Watch & Leather Showcase,Accessories,20,2026-09-28,2026-10-12,35,Completed
+PROMO-005,Work-From-Home Refresh,Home & Living,10,2026-10-18,2026-10-31,21,Completed
+PROMO-006,Active Recovery Weekend,Fitness & Sports,15,2026-11-07,2026-11-17,29,Completed
+PROMO-007,Cyber Electronics Preview,Electronics,15,2026-11-25,2026-12-05,33,Completed
+PROMO-008,Winter Accessories Warmup,Accessories,15,2026-12-09,2026-12-25,26,Active

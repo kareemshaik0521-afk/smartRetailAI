@@ -1,0 +1,6 @@
+{
+  "name": "SmartRetail AI – Promotion & Inventory Planner",
+  "description": "AI-driven retail decision-support platform combining K-Means customer segmentation, Random Forest demand forecasting, Apriori product affinity, inventory risk analysis, and constrained promotion optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

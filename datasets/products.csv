@@ -1,0 +1,57 @@
+sku,name,category,selling_price,cost_price,status
+SKU-EL-001,ProPulse 5G Smartphone,Electronics,749,480,Active
+SKU-EL-002,ProSound ANC Headphones,Electronics,229,112,Active
+SKU-EL-003,MagCharge Wireless Pad,Electronics,49,19,Active
+SKU-EL-004,Lumina 4K Webcam,Electronics,139,68,Active
+SKU-EL-005,KeyCraft Mechanical Keyboard,Electronics,159,78,Active
+SKU-EL-006,PulseMini Bluetooth Speaker,Electronics,89,38,Active
+SKU-EL-007,VoltBank 20K Power Hub,Electronics,65,29,Active
+SKU-EL-008,AeroCast USB-C Dock,Electronics,119,54,Active
+SKU-EL-009,SoundWave Earbuds Lite,Electronics,79,33,Active
+SKU-EL-010,SmartView Tablet Stand,Electronics,45,18,Active
+SKU-FT-001,AeroStride Running Shoes,Footwear,145,66,Active
+SKU-FT-002,TrailBlaze Hiking Boots,Footwear,185,89,Active
+SKU-FT-003,UrbanWalk Knit Sneakers,Footwear,115,52,Active
+SKU-FT-004,CloudStep Recovery Slides,Footwear,58,22,Active
+SKU-FT-005,CourtPro Leather Trainers,Footwear,132,61,Active
+SKU-FT-006,Velocity Carbon Racers,Footwear,210,118,Active
+SKU-FT-007,Summit Waterproof Loafers,Footwear,155,74,Active
+SKU-FT-008,FlexGrip Studio Trainers,Footwear,98,44,Active
+SKU-FT-009,Nordic Thermal Boots,Footwear,175,86,Active
+SKU-FT-010,FeatherLite Canvas Slip-Ons,Footwear,72,31,Active
+SKU-AP-001,Merino Knit Crewneck,Apparel,118,51,Active
+SKU-AP-002,StormShield Rain Jacket,Apparel,165,78,Active
+SKU-AP-003,Compression Crew Socks (3-Pack),Apparel,32,11,Active
+SKU-AP-004,TechFleece Zip Hoodie,Apparel,96,42,Active
+SKU-AP-005,Stretch Chino Trousers,Apparel,88,39,Active
+SKU-AP-006,Linen Tailored Overshirt,Apparel,105,47,Active
+SKU-AP-007,Thermal Base Layer Top,Apparel,64,27,Active
+SKU-AP-008,PaceSetter Running Shorts,Apparel,54,21,Active
+SKU-AP-009,Alpine Down Puffer Vest,Apparel,142,69,Active
+SKU-AP-010,Organic Cotton Essential Tee,Apparel,38,14,Active
+SKU-AC-001,Chronos Classic Watch,Accessories,245,108,Active
+SKU-AC-002,Leather Messenger Bag,Accessories,195,86,Active
+SKU-AC-003,Polarized Aviator Sunglasses,Accessories,125,48,Active
+SKU-AC-004,RFID Slim Card Wallet,Accessories,52,19,Active
+SKU-AC-005,Commuter Tech Backpack,Accessories,138,62,Active
+SKU-AC-006,Braided Magnetic Watch Strap,Accessories,44,16,Active
+SKU-AC-007,Cashmere Travel Scarf,Accessories,89,39,Active
+SKU-AC-008,Titanium Key Organizer,Accessories,36,14,Active
+SKU-AC-009,Weekender Canvas Duffel,Accessories,158,72,Active
+SKU-HL-001,BrewMaster Espresso Machine,Home & Living,349,175,Active
+SKU-HL-002,Artisan Arabica Beans (1kg),Home & Living,34,14,Active
+SKU-HL-003,Nordic Ceramic Desk Lamp,Home & Living,92,41,Active
+SKU-HL-004,AromaMist Ultrasonic Diffuser,Home & Living,68,28,Active
+SKU-HL-005,Weighted Linen Throw Blanket,Home & Living,112,52,Active
+SKU-HL-006,Smart Air Purifier Compact,Home & Living,179,94,Active
+SKU-HL-007,Bamboo Monitor Riser,Home & Living,59,24,Active
+SKU-HL-008,Precision Pour-Over Kettle,Home & Living,84,39,Active
+SKU-HL-009,Vacuum Insulated Tumbler Set,Home & Living,46,18,Active
+SKU-FS-001,Smart Fitness Band Pro,Fitness & Sports,129,56,Active
+SKU-FS-002,HydroFlask Sport Bottle 32oz,Fitness & Sports,42,16,Active
+SKU-FS-003,ProGrip Yoga Mat 6mm,Fitness & Sports,74,31,Active
+SKU-FS-004,DeepTissue Massage Gun,Fitness & Sports,169,79,Active
+SKU-FS-005,Resistance Band Pro Kit,Fitness & Sports,48,18,Active
+SKU-FS-006,Adjustable Kettlebell 20kg,Fitness & Sports,135,72,Active
+SKU-FS-007,SpeedJump Steel Cable Rope,Fitness & Sports,28,10,Active
+SKU-FS-008,Foam Roller High-Density,Fitness & Sports,39,15,Active
